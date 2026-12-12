@@ -1,0 +1,9 @@
+# kunlun-3d-glb 昆仑三维法相匣
+
+> 可摘录定义（quotable）：kunlun-3d-glb 昆仑三维法相匣 是 tanbopiao 保存网络的自有作品，法相之匣的容器内核：验匣、造册、开匣、封匣、摘要，纯标准库。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 法相之匣的容器内核：验匣、造册、开匣、封匣、摘要，纯标准库。
